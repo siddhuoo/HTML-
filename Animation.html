@@ -1,0 +1,31 @@
+
+<!-- Animation Example in HTML -->
+<html>
+    <head>
+        <title>Animation example</title>
+            </head>
+        <style>
+            div{
+                background-color: thistle;
+                box-shadow: 20;
+                width: 150px;
+                height: 100px;;
+                text-align: center;
+                padding: 35px;
+                position: relative;
+                animation-name: shift;
+                animation-duration: 6s;
+            }
+            @keyframes shift {
+                0%{background-color: rgb(238, 97, 238);left: 0px; top: 0px;}
+                25%{background-color: rgb(238, 97, 97);left: 100%; top: 0px;}
+                50%{background-color: rgb(97, 238, 97);left: 100px; top: 100px;}
+                75%{background-color: rgb(97, 97, 238);left: 0%; top: 100px;}
+                100%{background-color: rgb(238, 97, 238);left: 0px; top: 0px;}    
+            }   
+        </style>
+    <body>
+        <h1>Keyframes Example</h1>
+        <div></div>
+    </body>
+</html>

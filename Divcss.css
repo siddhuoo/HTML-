@@ -1,0 +1,74 @@
+ p{
+    background-color: rgb(84, 203, 243);
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    text-align: center;
+    border: 2px solid darkblue;
+    border-radius: 5px;
+    margin: 20px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease-in-out;
+
+}
+h1 {
+    background-color: rgb(251, 249, 249);
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    text-align: center;
+    
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    margin: 20px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3)
+}
+img {
+    border: 2px solid white;
+    border-radius: 1px;
+    box-shadow: 2px 2px 5px black(0, 0, 0, 0.3);
+    transition: transform 0.3s ease-in-out;
+}
+.btn {
+  font-weight: bold;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 8px;
+}
+
+.btn-signin {
+  background-color: white;
+  border: 2px solid #ccc;
+  color: #002244;
+}
+
+.btn-signin:hover {
+  background-color: #f0f0f0;
+}
+
+.btn-subscribe {
+  background-color: #00b7d8;
+  color: white;
+  border: none;
+}
+
+.btn-subscribe:hover {
+  background-color: #009fc2;
+} 
+
+/* 
+  <!-- Twitter Embed -->
+  <div class="news-article">
+    <h2>Follow Us on Twitter</h2>
+    <a class="twitter-timeline" data-height="300" href="https://twitter.com/ANI?ref_src=twsrc%5Etfw">Tweets by ANI</a>
+  </div>
+
+<!-- YouTube Embed -->
+  <div class="news-article">
+    <h2>Watch: Top 5 Headlines of the Day</h2>
+    <iframe src="https://www.youtube.com/embed/TK3nN7iHcdY" title="News Highlights" allowfullscreen></iframe>
+  </div> */ 

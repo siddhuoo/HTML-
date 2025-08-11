@@ -1,0 +1,99 @@
+
+<!-- Form Tag Example -->
+<html>
+    <head>
+    <title>Form Tag example </title>
+    </head>
+    <body>
+        <h1 align="center"> Test Drive Registation Form</h1>
+        <form align="center">
+            <fieldset>
+                <legend>Enter The Detail</legend>
+
+                <label for ="Name"> User Name: </label>
+                <input type="text" id="Name"
+                  placeholder="Enter your name" required><br><br>
+
+                <label for="Pass">Password:</label>
+                <input type="password" id="Pass" 
+                 placeholder="Enter your password" minlength="6" required><br><br>
+
+                   <label for ="Email">Email: </label>
+                <input type="Email" id="Email"
+                   placeholder="Enter your Email" ><br><br>
+
+                   <label for ="Aadhar Number">Aadhar: </label>
+                <input  type="Aadhar Number  " id="Aadhar Number"
+                   placeholder="Enter your aadhar" minlength="12" required><br><br>
+
+                   <label for ="Pan Number ">Pan Number: </label>
+                <input  type="Pan Number  " id="Pan Number"
+                   placeholder="Enter Pan Number " minlength="11" required><br><br>
+
+
+                <label for ="gender"> Choose Your gender: </label>
+                     <input type="radio" id="gender" name="Gender"> Male
+                     <input type="radio" id="gender" name="Gender"> Female
+                     <input type="radio" id="gender" name="Gender"> chakka
+                        <br><br>
+                        
+                     <label for ="car">Choose Your Car: </label>
+                <input type="checkbox" id="car1"  name="car1" value="BMW"> BMW
+                <input type="checkbox" id="car2" name="car2" value="Toyata"> Toyota
+                <input type="checkbox" id="car3" name="car3" value="Suzuki"> Maruti Suzuki Wagon R
+                    <br><br>
+
+                  Coose Your City:
+                  <select>
+                  <option>Pune</option>
+                  <option>Mumbai</option>
+                  <option>Delhi</option>
+                  <option>Banglore</option>
+                  <option>Chennai</option>
+                  <option>Ahmedabad</option>
+                  <option>Hyderabad</option>
+                  <option>Jaipur</option>
+                  <option>Lucknow</option>    
+                  </select>      
+                  <br><br>
+
+                  Comments Section: <br>
+                    <textarea rows="10" cols="50" placeholder="Enter your comments here..."></textarea> <br><br>
+
+                   <input type="submit" value="Submit"> ||
+                     <input type="button" value="Proceed"> ||
+                   <input type="reset" value="Reset"><br>
+                   <hr><br>
+            </fieldset>
+
+            <label for="color">
+              Choose a color:
+            </label>
+            <input type="file" id="fl" name="color" value="#ff0000"><br><br>
+            <input type="color" id="color" name="color" value="#ff0000"><br><br>
+            <label for="file">
+                choose a date:
+            </label>
+
+            <input type="date" id="dt" ><br><br>
+            <label for="dtl">
+                 choose a time:
+            <input type ="datetime-local" id="dtl" ><br><br>
+
+            <label for="number">
+                 choose a date and time:  
+            <input type ="number" id="dtl" ><br><br>
+
+            <label for="mon">
+                 choose a month:
+            <input type ="month" id="mon" ><br><br>
+
+            <label for="phone">
+                 Enter your phone number:
+            <input type ="tel" id="tel" ><br><br>
+
+             </label>
+            </form>
+    </body>
+</html>
+
